@@ -11,7 +11,7 @@ Elektronika Digitala:
 
 La señal digital es una señal discreta que recoge tan solo unos o ceros, es decir apagado o encendido.
 
-** ○Que diferencias hay entre una señal digital en una señal analogica.**
+** ○ Que diferencias hay entre una señal digital en una señal analogica.**
 
 Señal Digital. No puede tomar infinitos valores toma solo dos valores ,
 
@@ -20,7 +20,7 @@ Señal Digital. No puede tomar infinitos valores toma solo dos valores ,
                           
 Señal Analogica.Pasa por todos los valores, pueden ser, valores de temperatura,sonido, luz, presión, tiempo, valores analogicos tomando todos los valores.
 
-**○ Que es una puerta lógica? Que puertas lógicas hay, cual es la tabla de la “verdad”?**
+** ○ Que es una puerta lógica? Que puertas lógicas hay, cual es la tabla de la “verdad”? **
 
 Una puerta lógica, es un dispositivo electrónico con una función booleana u otras funciones como sumar o restar.
 
@@ -29,10 +29,12 @@ La multiplicación lógica (AND), suma lógica (OR), la negación lógica (NOT) 
 Una tabla de verdad representa todos los estados y combinaciones posibles que puede tener en sus entradas y el valor que toma la salida en cada caso.
 
 **○ Como pasar la tabla de la verdad a las funciones lógicas de Boole algebra.**
+![tabla de la verdad y  funciones lógicas de Boole algebra](https://www.monografias.com/trabajos104/algebra-boole-i/img7.png)
 
  **○Para qué sirve el método Karnaugh? Prueba hacerlo.**
 
 Sirve para simplificar las funciones.
+![Karnaugh](https://i.ytimg.com/vi/BCAOXUnPvUE/hqdefault.jpg)
 
 **○  Como hacer un circuito de  puertas lógicas ?**
 
