@@ -20,7 +20,7 @@ Señal Digital. No puede tomar infinitos valores toma solo dos valores ,
                           
 Señal Analogica.Pasa por todos los valores, pueden ser, valores de temperatura,sonido, luz, presión, tiempo, valores analogicos tomando todos los valores.
 
-** ○ Que es una puerta lógica? Que puertas lógicas hay, cual es la tabla de la “verdad”? **
+**○ Que es una puerta lógica? Que puertas lógicas hay, cual es la tabla de la “verdad”? **
 
 Una puerta lógica, es un dispositivo electrónico con una función booleana u otras funciones como sumar o restar.
 
@@ -31,12 +31,12 @@ Una tabla de verdad representa todos los estados y combinaciones posibles que pu
 **○ Como pasar la tabla de la verdad a las funciones lógicas de Boole algebra.**
 ![tabla de la verdad y  funciones lógicas de Boole algebra](https://www.monografias.com/trabajos104/algebra-boole-i/img7.png)
 
- **○Para qué sirve el método Karnaugh? Prueba hacerlo.**
+**○Para qué sirve el método Karnaugh? Prueba hacerlo.**
 
 Sirve para simplificar las funciones.
 ![Karnaugh](https://i.ytimg.com/vi/BCAOXUnPvUE/hqdefault.jpg)
 
-**○  Como hacer un circuito de  puertas lógicas ?**
+**○  Como hacer un circuito de  puertas lógicas?**
 
 
 **○ Como puedes crear puertas lógicas AND OR NOT utilizando puertas NAND? Para que es útil ? **
@@ -47,8 +47,8 @@ Es útil para la simplificación de los circuitos integrados en un mismo chip.
  
 
 
-○  **Cuales son las características  de las puertas lógicas integradas **
-**Se realiza  mediante circuitos electrónicos en los cuales se sustituyen los valores lógicos, 0 y 1 por niveles de tensión (voltaje) o corriente (intensidad).**
+**○  Cuales son las características  de las puertas lógicas integradas** 
+Se realiza  mediante circuitos electrónicos en los cuales se sustituyen los valores lógicos, 0 y 1 por niveles de tensión (voltaje) o corriente (intensidad).
 
 **En qué se diferencian TTL Y CMOS?**
  
@@ -57,7 +57,7 @@ Es útil para la simplificación de los circuitos integrados en un mismo chip.
 • Debido a que los tiempos de subida y bajada son mayores, la transmisión de las señales digitales resulta más sencilla y barata con los chips CMOS.
 • Los componentes CMOS son más susceptibles a daños por descargas electrostáticas con respecto a los componentes TTL. 
 
-○** Sistema bitarra eta hamaseitarra eta BCD kodigoa**
+**○Sistema bitarra eta hamaseitarra eta BCD kodigoa**
 
 El sistema binario, es un sistema numérico que solo usa dos dígitos: el 0 y el 1. En este sistema, los componentes se relacionan entre ellos y sirven para representar, textos o datos.
 
@@ -66,7 +66,7 @@ El sistema hexadecimal,es un método que utiliza como base el número 16, es dec
 El BCD, es un código para representar números decimales en el sistema binario,cada dígito decimal tiene una secuencia de 4 bits.
 
 
- ○** Zer da ALU bat? **
+  **○Zer da ALU bat? **
 ALU, (Unidad Aritmética Lógica) es un contador digital que realiza operaciones lógicas y aritméticas entre los datos de circuito, además establece comparaciones lógicas con los condicionales lógicos, “si”, “no”, y, “o”.
 
 
