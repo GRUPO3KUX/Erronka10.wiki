@@ -39,6 +39,7 @@ Sirve para simplificar las funciones.
 
 **○ Como hacer un circuito de  puertas lógicas?**
 
+![Circuito de Puertas Logicas](https://upload.wikimedia.org/wikipedia/commons/6/69/A_mayor_que_B_grande.png)
 
 **○ Como puedes crear puertas lógicas AND OR NOT utilizando puertas NAND? Para que es útil ?**
 
