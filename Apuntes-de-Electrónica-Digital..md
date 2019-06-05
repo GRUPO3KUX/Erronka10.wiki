@@ -222,7 +222,8 @@ Wiki es un concepto que se utiliza en el ámbito de Internet para referirse a la
 Los que solo desean usar el código fuente del proyecto, pueden descargarlo en un paquete ZIP que contiene todos los archivos y documentos.
 Los archivos con la extensión MD, son archivos de texto que se pueden abrir con el navegador web.
 **○Nola sortu bat?** 
-   Para crear un repositorio en GitHub, solo hay que seleccionar el botón “Create a New Repo”, de la barra de herramientas, habiendo entrado a GitHub con tu cuenta
+   
+Para crear un repositorio en GitHub, solo hay que seleccionar el botón “Create a New Repo”, de la barra de herramientas, habiendo entrado a GitHub con tu cuenta
 
 **○Nola igo fitxeroak? Eta nola eguneratu?**
    
