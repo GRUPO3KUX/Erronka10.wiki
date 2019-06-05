@@ -5,7 +5,7 @@ Xabier Ibarguren.
 Unai Aierbe.
 Khelihena Dedah.
 
-Elektronika Digitala:
+# Elektronika Digitala:
 
 **○ Que es una señal digital?**
 
@@ -104,7 +104,7 @@ Biestable T: Es igual que el biestable J-K, si T tiene el valor 0, la salida no 
 Se dice divisor de frecuencia un circuito que recibe en entrada una señal de una frecuencia determinada f y da una señal de salida de frecuencia f/n donde n es un número entero.
 
 
-**FPGA:**
+# FPGA:
 **○ Zer da FPGA bat?** 
 
 Los FPGA, son dispositivos digitales que son capaces de configurarse para cualquier aplicación, son rápidos y pueden trabajar en muchos procesos en paralelo.
@@ -119,7 +119,7 @@ Fiabilidad
 Mantenimiento a largo plazo  
  
 **○Zer da Alhambra II-a? Ze ezaugarri ditu?**
-  **Alhambra II:**
+ **Alhambra II:**
      Esta placa trata sobre explorar el lado de código abierto de los FPGA. Sabemos que son herramientas de software muy sorprendentes que pueden hacer muchas cosas ... pero no son de código abierto. Entonces, si te gusta la libertad.
 
 Alhambra II es la nueva versión de IceZum Alhambra (o Alhambra I). La principal diferencia es que el FPGA es 4K (el uso de la cadena de herramientas Open Source le da 8K).
@@ -153,7 +153,7 @@ Los pines de alimentación y los pines de E / S permiten un cortocircuito perman
 
 
    
-Motor DC baten kontrola:
+# Motor DC baten kontrola:
  **○Ze ezaugarri ditu DC motor batek?** 
 https://www.monografias.com/trabajos61/motores-corriente-continua/motores-corriente-continua.shtml
  **○Zer da H zubi bat?** 
@@ -169,7 +169,7 @@ Un puente H se construye con 4 interruptores (mecánicos o mediante transistores
 La función PWM requiere de un circuito en el cual hay distintas partes bien diferenciadas entre sí. El comparador es lo que se convierte en el nexo, contando con una salida y un total de dos entradas distintas.
  A la hora de configurarlo tenemos que tener en cuenta que una de las dos entradas se centra en dar espacio a la señal del modulador. Por su lado, la segunda entrada tiene que estar vinculada con un oscilador de tipo de dientes de sierra para que la función se pueda llevar a cabo con éxito.
 La señal que proporciona el oscilador con dientes es lo que determina la salida de la frecuencia. Es un sistema que ha dado buenas demostraciones de funcionar, convirtiéndose en un recurso muy utilizado en cuanto a la disponibilidad de recursos energéticos.
-**GitHub:**
+# GitHub:
 **○ Zer da?**
    GitHub es una compañía sin fines de lucro que ofrece un servicio de hosting de repositorios almacenados en la nube. Esencialmente, hace que sea más fácil para individuos y equipos usar Git como la versión de control y colaboración.
 La interfaz de GitHub es bastante fácil de usar para el desarrollador novato que quiera aprovechar las ventajas del Git. Sin GitHub, usar un Git generalmente requiere de un poco más de conocimientos de tecnología y uso de una línea de comando.
@@ -187,7 +187,7 @@ Otra opción es crear una copia de proyectos existentes, para eso se emplea la o
 
 
 
-** ○Nola jeitsi fitxeroak?**
+**○Nola jeitsi fitxeroak?**
    Los que solo desean usar el código fuente del proyecto, pueden descargarlo en un paquete ZIP que contiene todos los archivos y documentos.
 Los archivos con la extensión MD, son archivos de texto que se pueden abrir con el navegador web.
 **○Nola sortu bat?** 
