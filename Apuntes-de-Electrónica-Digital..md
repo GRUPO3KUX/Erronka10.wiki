@@ -203,7 +203,8 @@ Para subir el código de cualquier proyecto y administrarlo debidamente se emple
 Es un programa de control de versiones que hace posible controlar los cambios, ediciones, versiones y revisiones del código por varias personas o colaboradores.
 En Windows es necesario usar GitShell
 Otra opción es crear una copia de proyectos existentes, para eso se emplea la opción Fork.
- **○ Zer da wiki bat?**
+ 
+**○ Zer da wiki bat?**
    
 Wiki es un concepto que se utiliza en el ámbito de Internet para referirse a las páginas web cuyos contenidos pueden ser editados por múltiples usuarios a través de cualquier navegador. Dichas páginas, por lo tanto, se desarrollan a partir de la colaboración de los internautas, quienes pueden agregar, modificar o eliminar información.
 
