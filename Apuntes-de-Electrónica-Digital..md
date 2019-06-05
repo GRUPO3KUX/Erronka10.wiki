@@ -69,6 +69,7 @@ El BCD, es un código para representar números decimales en el sistema binario,
 
 
 **○Zer da ALU bat?**
+
 ALU, (Unidad Aritmética Lógica) es un contador digital que realiza operaciones lógicas y aritméticas entre los datos de circuito, además establece comparaciones lógicas con los condicionales lógicos, “si”, “no”, y, “o”.
 
 
@@ -82,6 +83,7 @@ ALU, (Unidad Aritmética Lógica) es un contador digital que realiza operaciones
 
 
 **○Zertan desberdintzen dira zirkuitu konbinazional eta sekuentzial bat?**
+
 En los circuitos convencionales, no tienen memoria, en cambio, la secuencial tiene memoria.
 
 ![Circuito comb y secuencial](https://sistemasomargarcia.files.wordpress.com/2015/08/foto1.jpg)
@@ -89,6 +91,7 @@ En los circuitos convencionales, no tienen memoria, en cambio, la secuencial tie
 
 
 **○Nola lortu memoria efektua?** 
+
 Para conseguir el efecto de la memoria, utilizamos un circuito combinacional, que sirve para almacenar las salidas.
 
 **○ Zein dira biestable mota ezagunenak?**
@@ -105,6 +108,7 @@ Biestable T: Es igual que el biestable J-K, si T tiene el valor 0, la salida no 
 
 
 **○ Nola lortu frekuentzia zatitzaile bat?**
+
 Se dice divisor de frecuencia un circuito que recibe en entrada una señal de una frecuencia determinada f y da una señal de salida de frecuencia f/n donde n es un número entero.
 
 
@@ -123,7 +127,8 @@ Fiabilidad
 Mantenimiento a largo plazo  
  
 **○Zer da Alhambra II-a? Ze ezaugarri ditu?**
- **Alhambra II:**
+ 
+**Alhambra II:**
      
 Esta placa trata sobre explorar el lado de código abierto de los FPGA. Sabemos que son herramientas de software muy sorprendentes que pueden hacer muchas cosas ... pero no son de código abierto. Entonces, si te gusta la libertad.
 
@@ -150,9 +155,7 @@ Características:
 * Fuente de alimentación USB, dos conectores (hasta 4.8A)
 * Los pines de alimentación y los pines de E / S permiten un cortocircuito permanente
 
-![Alhambra II](https://lh3.googleusercontent.com/-SlXc0aV7WqI/WG19EEsAi8I/AAAAAAAAEhM/HdasB8nbcfQaE62kgG_8Y3XVixT8NKPcwCLcB/s1600/20170104_233714.jpg)
-
-
+![AL II](https://lh3.googleusercontent.com/-SlXc0aV7WqI/WG19EEsAi8I/AAAAAAAAEhM/HdasB8nbcfQaE62kgG_8Y3XVixT8NKPcwCLcB/s1600/20170104_233714.jpg)
 
 **○ Nola konfiguratzen da?**
    
