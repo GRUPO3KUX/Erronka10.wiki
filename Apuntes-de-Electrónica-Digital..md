@@ -30,11 +30,13 @@ La multiplicación lógica (AND), suma lógica (OR), la negación lógica (NOT) 
 Una tabla de verdad representa todos los estados y combinaciones posibles que puede tener en sus entradas y el valor que toma la salida en cada caso.
 
 **○ Como pasar la tabla de la verdad a las funciones lógicas de Boole algebra.**
+
 ![tabla de la verdad y  funciones lógicas de Boole algebra](https://www.monografias.com/trabajos104/algebra-boole-i/img7.png)
 
 **○ Para qué sirve el método Karnaugh? Prueba hacerlo.**
 
 Sirve para simplificar las funciones.
+
 ![Karnaugh](https://i.ytimg.com/vi/BCAOXUnPvUE/hqdefault.jpg)
 
 **○ Como hacer un circuito de  puertas lógicas?**
@@ -50,6 +52,7 @@ Es útil para la simplificación de los circuitos integrados en un mismo chip.
 
 
 **○ Cuales son las características  de las puertas lógicas integradas** 
+
 Se realiza  mediante circuitos electrónicos en los cuales se sustituyen los valores lógicos, 0 y 1 por niveles de tensión (voltaje) o corriente (intensidad).
 
 **○En qué se diferencian TTL Y CMOS?**
