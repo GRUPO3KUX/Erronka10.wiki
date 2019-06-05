@@ -15,7 +15,7 @@ La señal digital es una señal discreta que recoge tan solo unos o ceros, es de
 
 Señal Digital. No puede tomar infinitos valores toma solo dos valores ,
 
- 1=  ON , SI,    V,  5V,  ENCENDIDO.                                                                                               
+ 1=  ON , SI,    V,  3,3V,  ENCENDIDO.                                                                                               
  0= OFF, NO,  F,  0V , APAGADO.    
                           
 Señal Analogica.Pasa por todos los valores, pueden ser, valores de temperatura,sonido, luz, presión, tiempo, valores analogicos tomando todos los valores.
@@ -50,7 +50,7 @@ Es útil para la simplificación de los circuitos integrados en un mismo chip.
 **○ Cuales son las características  de las puertas lógicas integradas** 
 Se realiza  mediante circuitos electrónicos en los cuales se sustituyen los valores lógicos, 0 y 1 por niveles de tensión (voltaje) o corriente (intensidad).
 
-**En qué se diferencian TTL Y CMOS?**
+**○En qué se diferencian TTL Y CMOS?**
  
 • Los componentes CMOS son usualmente más caros que los equivalentes en TTL. Sin embargo, la tecnología CMOS es más barata a nivel de sistema, esto debido a los chips que poseen un menor tamaño además que requieren menos regulación.
 • Los circuitos CMOS no drenan tanta potencia como los TTL en los períodos de inactividad. Sin embargo, el consumo de potencia de los CMOS se incrementa más rápidamente que los TTL al aumentar la velocidad del reloj. Un menor consumo de corriente requiere menor distribución de la fuente de alimentación, teniendo como producto un diseño más sencillo y barato.
@@ -66,7 +66,7 @@ El sistema hexadecimal,es un método que utiliza como base el número 16, es dec
 El BCD, es un código para representar números decimales en el sistema binario,cada dígito decimal tiene una secuencia de 4 bits.
 
 
-  **○Zer da ALU bat?**
+**○Zer da ALU bat?**
 ALU, (Unidad Aritmética Lógica) es un contador digital que realiza operaciones lógicas y aritméticas entre los datos de circuito, además establece comparaciones lógicas con los condicionales lógicos, “si”, “no”, y, “o”.
 
 
@@ -79,13 +79,14 @@ ALU, (Unidad Aritmética Lógica) es un contador digital que realiza operaciones
 
 
 
-**○ Zertan desberdintzen dira zirkuitu konbinazional eta sekuentzial bat?**
+**○Zertan desberdintzen dira zirkuitu konbinazional eta sekuentzial bat?**
 En los circuitos convencionales, no tienen memoria, en cambio, la secuencial tiene memoria
 
 
 
-**○ Nola lortu memoria efektua?** 
+**○Nola lortu memoria efektua?** 
 Para conseguir el efecto de la memoria, utilizamos un circuito combinacional, que sirve para almacenar las salidas.
+
 **○ Zein dira biestable mota ezagunenak?**
 
 Tipos de biestables:
@@ -103,10 +104,7 @@ Biestable T: Es igual que el biestable J-K, si T tiene el valor 0, la salida no 
 Se dice divisor de frecuencia un circuito que recibe en entrada una señal de una frecuencia determinada f y da una señal de salida de frecuencia f/n donde n es un número entero.
 
 
-
-
-
-FPGA: 
+**FPGA:**
 **○ Zer da FPGA bat?** 
 
 Los FPGA, son dispositivos digitales que son capaces de configurarse para cualquier aplicación, son rápidos y pueden trabajar en muchos procesos en paralelo.
@@ -119,8 +117,9 @@ Tiempo en llegar al mercado
 Precio
 Fiabilidad
 Mantenimiento a largo plazo  
- **○Zer da Alhambra II-a? Ze ezaugarri ditu?**
-           Alhambra II:
+ 
+**○Zer da Alhambra II-a? Ze ezaugarri ditu?**
+  **Alhambra II:**
      Esta placa trata sobre explorar el lado de código abierto de los FPGA. Sabemos que son herramientas de software muy sorprendentes que pueden hacer muchas cosas ... pero no son de código abierto. Entonces, si te gusta la libertad.
 
 Alhambra II es la nueva versión de IceZum Alhambra (o Alhambra I). La principal diferencia es que el FPGA es 4K (el uso de la cadena de herramientas Open Source le da 8K).
