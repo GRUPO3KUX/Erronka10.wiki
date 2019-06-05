@@ -149,6 +149,8 @@ Características:
 * Fuente de alimentación USB, dos conectores (hasta 4.8A)
 * Los pines de alimentación y los pines de E / S permiten un cortocircuito permanente
 
+![Alhambra II](https://lh3.googleusercontent.com/-SlXc0aV7WqI/WG19EEsAi8I/AAAAAAAAEhM/HdasB8nbcfQaE62kgG_8Y3XVixT8NKPcwCLcB/s1600/20170104_233714.jpg)
+
 
 
 **○ Nola konfiguratzen da?**
@@ -162,7 +164,8 @@ https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C
  **○Ze ezaugarri ditu DC motor batek?** 
 
 https://www.monografias.com/trabajos61/motores-corriente-continua/motores-corriente-continua.shtml
- **○Zer da H zubi bat?** 
+ 
+**○Zer da H zubi bat?** 
    
 El puente H  es un circuito electrónico que permite a un motor eléctrico DC girar en ambos sentidos, avanzar y retrocerder.
 Los puentes H ya vienen hechos en algunos circuitos integrados, pero también se pueden construir a partir de componentes eléctricos y/o electrónicos.
