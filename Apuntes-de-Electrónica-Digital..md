@@ -124,7 +124,8 @@ Mantenimiento a largo plazo
  
 **○Zer da Alhambra II-a? Ze ezaugarri ditu?**
  **Alhambra II:**
-     Esta placa trata sobre explorar el lado de código abierto de los FPGA. Sabemos que son herramientas de software muy sorprendentes que pueden hacer muchas cosas ... pero no son de código abierto. Entonces, si te gusta la libertad.
+     
+Esta placa trata sobre explorar el lado de código abierto de los FPGA. Sabemos que son herramientas de software muy sorprendentes que pueden hacer muchas cosas ... pero no son de código abierto. Entonces, si te gusta la libertad.
 
 Alhambra II es la nueva versión de IceZum Alhambra (o Alhambra I). La principal diferencia es que el FPGA es 4K (el uso de la cadena de herramientas Open Source le da 8K).
 Características:
