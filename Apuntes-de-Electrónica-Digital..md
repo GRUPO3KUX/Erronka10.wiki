@@ -10,7 +10,7 @@ Khelihena Dedah.
 **○ Que es una señal digital?**
 
 La señal digital es una señal discreta que recoge tan solo unos o ceros, es decir apagado o encendido.
-![Señal Digital](https://www.google.com/search?q=se%C3%B1al+digital&safe=strict&rlz=1C1GGRV_enES817ES817&source=lnms&tbm=isch&sa=X&ved=0ahUKEwil9tHE5dHiAhV9AmMBHaQfDzYQ_AUIECgB&biw=1366&bih=657#imgrc=cinceXSPHVHGjM:)
+![Señal Digital](https://upload.wikimedia.org/wikipedia/commons/8/8d/Bmc.png)
 
 **○ Que diferencias hay entre una señal digital en una señal analogica.**
 
