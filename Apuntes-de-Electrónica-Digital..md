@@ -11,7 +11,7 @@ Elektronika Digitala:
 
 La señal digital es una señal discreta que recoge tan solo unos o ceros, es decir apagado o encendido.
 
-** ○ Que diferencias hay entre una señal digital en una señal analogica.**
+**○ Que diferencias hay entre una señal digital en una señal analogica.**
 
 Señal Digital. No puede tomar infinitos valores toma solo dos valores ,
 
@@ -20,7 +20,7 @@ Señal Digital. No puede tomar infinitos valores toma solo dos valores ,
                           
 Señal Analogica.Pasa por todos los valores, pueden ser, valores de temperatura,sonido, luz, presión, tiempo, valores analogicos tomando todos los valores.
 
-**○ Que es una puerta lógica? Que puertas lógicas hay, cual es la tabla de la “verdad”? **
+**○ Que es una puerta lógica? Que puertas lógicas hay, cual es la tabla de la verdad?**
 
 Una puerta lógica, es un dispositivo electrónico con una función booleana u otras funciones como sumar o restar.
 
@@ -31,15 +31,15 @@ Una tabla de verdad representa todos los estados y combinaciones posibles que pu
 **○ Como pasar la tabla de la verdad a las funciones lógicas de Boole algebra.**
 ![tabla de la verdad y  funciones lógicas de Boole algebra](https://www.monografias.com/trabajos104/algebra-boole-i/img7.png)
 
-**○Para qué sirve el método Karnaugh? Prueba hacerlo.**
+**○ Para qué sirve el método Karnaugh? Prueba hacerlo.**
 
 Sirve para simplificar las funciones.
 ![Karnaugh](https://i.ytimg.com/vi/BCAOXUnPvUE/hqdefault.jpg)
 
-**○  Como hacer un circuito de  puertas lógicas?**
+**○ Como hacer un circuito de  puertas lógicas?**
 
 
-**○ Como puedes crear puertas lógicas AND OR NOT utilizando puertas NAND? Para que es útil ? **
+**○ Como puedes crear puertas lógicas AND OR NOT utilizando puertas NAND? Para que es útil ?**
 
 Si en un mismo chip tenemos varios circuitos de AND OR NOT, podemos simplificarlo en un mismo circuito utilizando NAND.
 
@@ -47,7 +47,7 @@ Es útil para la simplificación de los circuitos integrados en un mismo chip.
  
 
 
-**○  Cuales son las características  de las puertas lógicas integradas** 
+**○ Cuales son las características  de las puertas lógicas integradas** 
 Se realiza  mediante circuitos electrónicos en los cuales se sustituyen los valores lógicos, 0 y 1 por niveles de tensión (voltaje) o corriente (intensidad).
 
 **En qué se diferencian TTL Y CMOS?**
@@ -66,7 +66,7 @@ El sistema hexadecimal,es un método que utiliza como base el número 16, es dec
 El BCD, es un código para representar números decimales en el sistema binario,cada dígito decimal tiene una secuencia de 4 bits.
 
 
-  **○Zer da ALU bat? **
+  **○Zer da ALU bat?**
 ALU, (Unidad Aritmética Lógica) es un contador digital que realiza operaciones lógicas y aritméticas entre los datos de circuito, además establece comparaciones lógicas con los condicionales lógicos, “si”, “no”, y, “o”.
 
 
@@ -79,7 +79,7 @@ ALU, (Unidad Aritmética Lógica) es un contador digital que realiza operaciones
 
 
 
-**○ Zertan desberdintzen dira zirkuitu konbinazional eta sekuentzial bat? **
+**○ Zertan desberdintzen dira zirkuitu konbinazional eta sekuentzial bat?**
 En los circuitos convencionales, no tienen memoria, en cambio, la secuencial tiene memoria
 
 
@@ -99,7 +99,7 @@ Biestable J-K: La entrada K actúa para la puesta 0(reset) en cambio la J actúa
 Biestable T: Es igual que el biestable J-K, si T tiene el valor 0, la salida no cambia de estado en  cambio si es 1 la salida cambia de estado.
 
 
-**○ Nola lortu frekuentzia zatitzaile bat? **
+**○ Nola lortu frekuentzia zatitzaile bat?**
 Se dice divisor de frecuencia un circuito que recibe en entrada una señal de una frecuencia determinada f y da una señal de salida de frecuencia f/n donde n es un número entero.
 
 
@@ -113,13 +113,13 @@ Los FPGA, son dispositivos digitales que son capaces de configurarse para cualqu
 
 
 
-**○ Ze abantaila ditu? **
+**○ Ze abantaila ditu?**
 Rendimiento
 Tiempo en llegar al mercado
 Precio
 Fiabilidad
 Mantenimiento a largo plazo  
-○ **Zer da Alhambra II-a? Ze ezaugarri ditu? **
+ **○Zer da Alhambra II-a? Ze ezaugarri ditu?**
            Alhambra II:
      Esta placa trata sobre explorar el lado de código abierto de los FPGA. Sabemos que son herramientas de software muy sorprendentes que pueden hacer muchas cosas ... pero no son de código abierto. Entonces, si te gusta la libertad.
 
@@ -155,9 +155,9 @@ Los pines de alimentación y los pines de E / S permiten un cortocircuito perman
 
    
 Motor DC baten kontrola:
- ○** Ze ezaugarri ditu DC motor batek?** 
+ **○Ze ezaugarri ditu DC motor batek?** 
 https://www.monografias.com/trabajos61/motores-corriente-continua/motores-corriente-continua.shtml
-○ **Zer da H zubi bat?** 
+ **○Zer da H zubi bat?** 
    El puente H  es un circuito electrónico que permite a un motor eléctrico DC girar en ambos sentidos, avanzar y retrocerder.
 Los puentes H ya vienen hechos en algunos circuitos integrados, pero también se pueden construir a partir de componentes eléctricos y/o electrónicos.
 Un puente H se construye con 4 interruptores (mecánicos o mediante transistores). Cuandos los interruptores S1 y S4 están cerrados ( S2 y S3 abiertos ) se aplica una tensión haciendo girar el motor en un sentido. Abriendo los interruptores S1 y S4 ( cerrando S2 y S3 ), el voltaje se invierte, permitiendo el giro en sentido inverso del motor.
@@ -165,13 +165,13 @@ Un puente H se construye con 4 interruptores (mecánicos o mediante transistores
  
  
  
-○** Zer da PWM-a?** 
+**○Zer da PWM-a?** 
   PWM son siglas en inglés que significan Pulse Width Modulation y que lo podemos traducir a español como Modulación de ancho de pulso. Puede ser que esto no te diga nada de momento, pero al terminar el artículo tomará todo el sentido del mundo.
 La función PWM requiere de un circuito en el cual hay distintas partes bien diferenciadas entre sí. El comparador es lo que se convierte en el nexo, contando con una salida y un total de dos entradas distintas.
  A la hora de configurarlo tenemos que tener en cuenta que una de las dos entradas se centra en dar espacio a la señal del modulador. Por su lado, la segunda entrada tiene que estar vinculada con un oscilador de tipo de dientes de sierra para que la función se pueda llevar a cabo con éxito.
 La señal que proporciona el oscilador con dientes es lo que determina la salida de la frecuencia. Es un sistema que ha dado buenas demostraciones de funcionar, convirtiéndose en un recurso muy utilizado en cuanto a la disponibilidad de recursos energéticos.
 **GitHub:**
-**○ Zer da? **
+**○ Zer da?**
    GitHub es una compañía sin fines de lucro que ofrece un servicio de hosting de repositorios almacenados en la nube. Esencialmente, hace que sea más fácil para individuos y equipos usar Git como la versión de control y colaboración.
 La interfaz de GitHub es bastante fácil de usar para el desarrollador novato que quiera aprovechar las ventajas del Git. Sin GitHub, usar un Git generalmente requiere de un poco más de conocimientos de tecnología y uso de una línea de comando.
 
@@ -183,17 +183,17 @@ Para subir el código de cualquier proyecto y administrarlo debidamente se emple
 Es un programa de control de versiones que hace posible controlar los cambios, ediciones, versiones y revisiones del código por varias personas o colaboradores.
 En Windows es necesario usar GitShell
 Otra opción es crear una copia de proyectos existentes, para eso se emplea la opción Fork.
- **○ Zer da wiki bat? **
+ **○ Zer da wiki bat?**
    Wiki es un concepto que se utiliza en el ámbito de Internet para referirse a las páginas web cuyos contenidos pueden ser editados por múltiples usuarios a través de cualquier navegador. Dichas páginas, por lo tanto, se desarrollan a partir de la colaboración de los internautas, quienes pueden agregar, modificar o eliminar información.
 
 
 
-○** Nola jeitsi fitxeroak? **
+** ○Nola jeitsi fitxeroak?**
    Los que solo desean usar el código fuente del proyecto, pueden descargarlo en un paquete ZIP que contiene todos los archivos y documentos.
 Los archivos con la extensión MD, son archivos de texto que se pueden abrir con el navegador web.
-○ **Nola sortu bat?** 
+**○Nola sortu bat?** 
    Para crear un repositorio en GitHub, solo hay que seleccionar el botón “Create a New Repo”, de la barra de herramientas, habiendo entrado a GitHub con tu cuenta
-○** Nola igo fitxeroak? Eta nola eguneratu?**
+**○Nola igo fitxeroak? Eta nola eguneratu?**
    Para subir un proyecto ya realizado a GitHub, habrá que seguir exactamente los mismos pasos, ya que para iniciar un proyecto nuevo, habrá que subir los archivos creados y luego modificarlos en el editor de la página.
 En este caso, los archivos junto con su contenido, ya están hechos. Solo hay que subirlos y editarlos si surge algún inconveniente.
 Para subir un archivo hay que ubicarse en la carpeta del repositorio y seguir estos pasos:
