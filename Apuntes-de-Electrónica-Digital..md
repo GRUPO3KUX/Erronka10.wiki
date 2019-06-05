@@ -106,6 +106,8 @@ Para conseguir el efecto de la memoria, utilizamos un circuito combinacional, qu
 
 Tipos de biestables:
 
+
+
 Biestable R-S: Tiene dos entradas de set y reset, y una salia Q capaz de almacenar un bit de información.
 
 Biestable D: Son biestables de datos, tienen solo una entrada, la entrada D.
