@@ -60,8 +60,11 @@ Se realiza  mediante circuitos electrónicos en los cuales se sustituyen los val
 **○En qué se diferencian TTL Y CMOS?**
  
 • Los componentes CMOS son usualmente más caros que los equivalentes en TTL. Sin embargo, la tecnología CMOS es más barata a nivel de sistema, esto debido a los chips que poseen un menor tamaño además que requieren menos regulación.
+
 • Los circuitos CMOS no drenan tanta potencia como los TTL en los períodos de inactividad. Sin embargo, el consumo de potencia de los CMOS se incrementa más rápidamente que los TTL al aumentar la velocidad del reloj. Un menor consumo de corriente requiere menor distribución de la fuente de alimentación, teniendo como producto un diseño más sencillo y barato.
+
 • Debido a que los tiempos de subida y bajada son mayores, la transmisión de las señales digitales resulta más sencilla y barata con los chips CMOS.
+
 • Los componentes CMOS son más susceptibles a daños por descargas electrostáticas con respecto a los componentes TTL. 
 
 **○Sistema bitarra eta hamaseitarra eta BCD kodigoa**
