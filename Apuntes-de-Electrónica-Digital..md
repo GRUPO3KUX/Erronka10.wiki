@@ -216,6 +216,7 @@ Los que solo desean usar el código fuente del proyecto, pueden descargarlo en u
 Los archivos con la extensión MD, son archivos de texto que se pueden abrir con el navegador web.
 **○Nola sortu bat?** 
    Para crear un repositorio en GitHub, solo hay que seleccionar el botón “Create a New Repo”, de la barra de herramientas, habiendo entrado a GitHub con tu cuenta
+
 **○Nola igo fitxeroak? Eta nola eguneratu?**
    
 Para subir un proyecto ya realizado a GitHub, habrá que seguir exactamente los mismos pasos, ya que para iniciar un proyecto nuevo, habrá que subir los archivos creados y luego modificarlos en el editor de la página.
