@@ -82,7 +82,9 @@ ALU, (Unidad Aritmética Lógica) es un contador digital que realiza operaciones
 
 
 **○Zertan desberdintzen dira zirkuitu konbinazional eta sekuentzial bat?**
-En los circuitos convencionales, no tienen memoria, en cambio, la secuencial tiene memoria
+En los circuitos convencionales, no tienen memoria, en cambio, la secuencial tiene memoria.
+
+![Circuito comb y secuencial](https://sistemasomargarcia.files.wordpress.com/2015/08/foto1.jpg)
 
 
 
@@ -126,40 +128,43 @@ Mantenimiento a largo plazo
 
 Alhambra II es la nueva versión de IceZum Alhambra (o Alhambra I). La principal diferencia es que el FPGA es 4K (el uso de la cadena de herramientas Open Source le da 8K).
 Características:
-      Placa de desarrollo FPGA iCE40HX4K (Lattice) (8K utilizando el conjunto de herramientas de código abierto)
-Hardware abierto
-Compatible con opensource [icestorm toolchain] (Compatible con opensource icestorm toolchain) e Icestudio
-Arduino como tablero: pinout similar a Arduino uno
-Puedes reutilizar la mayoría de los escudos disponibles
-Controla tus robots / printbots desde un FPGA
-El dispositivo USB FTDI 2232H permite la programación FPGA y la interfaz UART a una PC
-Interruptor electrónico de ENCENDIDO / APAGADO (apague su robot móvil fácilmente, encenderlo no sobrecarga su puerto USB)
-8 LED de uso general (LED de usuario)
-2 pulsadores de uso general
-Memoria flash de 32Mb para hasta 30 flujos de bits o datos de usuario
-20 pines de entrada / salida 3.3V (5V tolerante)
-Todos los pines de E / S incluyen resistencias en serie de 200 ohmios para activación directa de LED
-Convertidor A / D de 4 canales, 12 bits
-Pines de arranque en frío accesibles desde GPIO
-Reguladores de conmutación para procesamiento de alta frecuencia a entrada de baja potencia
-Oscilador MEMS de 12 MHZ
-Botón de reinicio
-Fuente de alimentación USB, dos conectores (hasta 4.8A)
-Los pines de alimentación y los pines de E / S permiten un cortocircuito permanente
+* Placa de desarrollo FPGA iCE40HX4K (Lattice) (8K utilizando el conjunto de herramientas de código abierto)
+* Hardware abierto
+* Compatible con opensource [icestorm toolchain] (Compatible con opensource icestorm toolchain) e Icestudio
+* Arduino como tablero: pinout similar a Arduino uno
+* Puedes reutilizar la mayoría de los escudos disponibles
+* Controla tus robots / printbots desde un FPGA
+* El dispositivo USB FTDI 2232H permite la programación FPGA y la interfaz UART a una PC
+* Interruptor electrónico de ENCENDIDO / APAGADO (apague su robot móvil fácilmente, encenderlo no sobrecarga su puerto USB)
+* 8 LED de uso general (LED de usuario)
+* 2 pulsadores de uso general
+* Memoria flash de 32Mb para hasta 30 flujos de bits o datos de usuario
+* 20 pines de entrada / salida 3.3V (5V tolerante)
+* Todos los pines de E / S incluyen resistencias en serie de 200 ohmios para activación directa de LED
+* Convertidor A / D de 4 canales, 12 bits
+* Pines de arranque en frío accesibles desde GPIO
+* Reguladores de conmutación para procesamiento de alta frecuencia a entrada de baja potencia
+* Oscilador MEMS de 12 MHZ
+* Botón de reinicio
+* Fuente de alimentación USB, dos conectores (hasta 4.8A)
+* Los pines de alimentación y los pines de E / S permiten un cortocircuito permanente
 
 
 
 **○ Nola konfiguratzen da?**
-   https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!
+   
+https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-2:-%C2%A1Poniendo-en-marcha-Icestudio!
 
 
 
    
 # Motor DC baten kontrola:
  **○Ze ezaugarri ditu DC motor batek?** 
+
 https://www.monografias.com/trabajos61/motores-corriente-continua/motores-corriente-continua.shtml
  **○Zer da H zubi bat?** 
-   El puente H  es un circuito electrónico que permite a un motor eléctrico DC girar en ambos sentidos, avanzar y retrocerder.
+   
+El puente H  es un circuito electrónico que permite a un motor eléctrico DC girar en ambos sentidos, avanzar y retrocerder.
 Los puentes H ya vienen hechos en algunos circuitos integrados, pero también se pueden construir a partir de componentes eléctricos y/o electrónicos.
 Un puente H se construye con 4 interruptores (mecánicos o mediante transistores). Cuandos los interruptores S1 y S4 están cerrados ( S2 y S3 abiertos ) se aplica una tensión haciendo girar el motor en un sentido. Abriendo los interruptores S1 y S4 ( cerrando S2 y S3 ), el voltaje se invierte, permitiendo el giro en sentido inverso del motor.
  
@@ -167,17 +172,21 @@ Un puente H se construye con 4 interruptores (mecánicos o mediante transistores
  
  
 **○Zer da PWM-a?** 
-  PWM son siglas en inglés que significan Pulse Width Modulation y que lo podemos traducir a español como Modulación de ancho de pulso. Puede ser que esto no te diga nada de momento, pero al terminar el artículo tomará todo el sentido del mundo.
+  
+PWM son siglas en inglés que significan Pulse Width Modulation y que lo podemos traducir a español como Modulación de ancho de pulso. Puede ser que esto no te diga nada de momento, pero al terminar el artículo tomará todo el sentido del mundo.
 La función PWM requiere de un circuito en el cual hay distintas partes bien diferenciadas entre sí. El comparador es lo que se convierte en el nexo, contando con una salida y un total de dos entradas distintas.
  A la hora de configurarlo tenemos que tener en cuenta que una de las dos entradas se centra en dar espacio a la señal del modulador. Por su lado, la segunda entrada tiene que estar vinculada con un oscilador de tipo de dientes de sierra para que la función se pueda llevar a cabo con éxito.
 La señal que proporciona el oscilador con dientes es lo que determina la salida de la frecuencia. Es un sistema que ha dado buenas demostraciones de funcionar, convirtiéndose en un recurso muy utilizado en cuanto a la disponibilidad de recursos energéticos.
 # GitHub:
+
 **○ Zer da?**
-   GitHub es una compañía sin fines de lucro que ofrece un servicio de hosting de repositorios almacenados en la nube. Esencialmente, hace que sea más fácil para individuos y equipos usar Git como la versión de control y colaboración.
+   
+GitHub es una compañía sin fines de lucro que ofrece un servicio de hosting de repositorios almacenados en la nube. Esencialmente, hace que sea más fácil para individuos y equipos usar Git como la versión de control y colaboración.
 La interfaz de GitHub es bastante fácil de usar para el desarrollador novato que quiera aprovechar las ventajas del Git. Sin GitHub, usar un Git generalmente requiere de un poco más de conocimientos de tecnología y uso de una línea de comando.
 
 **○ Zer da repositorio bat?**
-    Los proyectos en Github se guardan en carpetas llamadas Repositorios o Repo. En ellas se almacenan todos los archivos, el código y la documentación.
+    
+Los proyectos en Github se guardan en carpetas llamadas Repositorios o Repo. En ellas se almacenan todos los archivos, el código y la documentación.
 Después de crear nuestra cuenta podemos crear uno o un número ilimitado de repositorios.
 Pueden ser públicos o privados y poseer varios colaboradores.
 Para subir el código de cualquier proyecto y administrarlo debidamente se emplea Git.
@@ -185,17 +194,20 @@ Es un programa de control de versiones que hace posible controlar los cambios, e
 En Windows es necesario usar GitShell
 Otra opción es crear una copia de proyectos existentes, para eso se emplea la opción Fork.
  **○ Zer da wiki bat?**
-   Wiki es un concepto que se utiliza en el ámbito de Internet para referirse a las páginas web cuyos contenidos pueden ser editados por múltiples usuarios a través de cualquier navegador. Dichas páginas, por lo tanto, se desarrollan a partir de la colaboración de los internautas, quienes pueden agregar, modificar o eliminar información.
+   
+Wiki es un concepto que se utiliza en el ámbito de Internet para referirse a las páginas web cuyos contenidos pueden ser editados por múltiples usuarios a través de cualquier navegador. Dichas páginas, por lo tanto, se desarrollan a partir de la colaboración de los internautas, quienes pueden agregar, modificar o eliminar información.
 
 
 
 **○Nola jeitsi fitxeroak?**
-   Los que solo desean usar el código fuente del proyecto, pueden descargarlo en un paquete ZIP que contiene todos los archivos y documentos.
+   
+Los que solo desean usar el código fuente del proyecto, pueden descargarlo en un paquete ZIP que contiene todos los archivos y documentos.
 Los archivos con la extensión MD, son archivos de texto que se pueden abrir con el navegador web.
 **○Nola sortu bat?** 
    Para crear un repositorio en GitHub, solo hay que seleccionar el botón “Create a New Repo”, de la barra de herramientas, habiendo entrado a GitHub con tu cuenta
 **○Nola igo fitxeroak? Eta nola eguneratu?**
-   Para subir un proyecto ya realizado a GitHub, habrá que seguir exactamente los mismos pasos, ya que para iniciar un proyecto nuevo, habrá que subir los archivos creados y luego modificarlos en el editor de la página.
+   
+Para subir un proyecto ya realizado a GitHub, habrá que seguir exactamente los mismos pasos, ya que para iniciar un proyecto nuevo, habrá que subir los archivos creados y luego modificarlos en el editor de la página.
 En este caso, los archivos junto con su contenido, ya están hechos. Solo hay que subirlos y editarlos si surge algún inconveniente.
 Para subir un archivo hay que ubicarse en la carpeta del repositorio y seguir estos pasos:
 git add archivo
